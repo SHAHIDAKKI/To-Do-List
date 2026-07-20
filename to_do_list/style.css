@@ -1,0 +1,48 @@
+body
+{
+    background-color: lightblue;
+    font-family: Arial;
+}
+
+.container
+{
+    width: 400px;
+    margin: 50px auto;
+    background-color: white;
+    padding:20px;
+    border-radius:10px;
+}
+
+h1
+{
+    text-align:center;
+}
+
+input
+{
+    width:70%;
+    height:35px;
+    font-size:18px;
+}
+
+button
+{
+    height:40px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+li
+{
+    margin-top:15px;
+    font-size:20px;
+}
+
+.delete
+{
+    float:right;
+    background:red;
+    color:white;
+    border:none;
+    padding:5px 10px;
+}
